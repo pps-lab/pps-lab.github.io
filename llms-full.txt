@@ -564,6 +564,27 @@ I completed my M.Sc degree in Computer Science at ETH Zurich with distinction. B
 
 # Publications
 
+## SNARKUNSAT: Verifiable UNSAT at Scale
+
+URL: https://pps-lab.com/publications/snarkunsat/
+Authors: Ashwin Karthikeyan, Kuldeep S. Meel, Anwar Hithnawi
+Venue: Preprint, arXiv:2612.29563 (2026)
+Paper: https://arxiv.org/abs/2612.29563
+Code: https://github.com/pps-lab/snarkunsat
+
+Abstract: As AI-generated code enters production and safety-critical software grows increasingly complex, formal verification is becoming essential for establishing software correctness and security. A broad class of verification tasks reduces to Boolean unsatisfiability (UNSAT), for which solver-generated witnesses enable independent validation of solver verdicts. However, these witnesses can grow to tens of gigabytes within an hour of solving, and disclosing either the formula or the witness may expose sensitive implementation details of proprietary software. zk-SNARKs offer a promising approach to addressing both challenges simultaneously. However, existing approaches incur prohibitive computational and memory overhead due to their witness representations and shift the trust burden from the solver to an unverified implementation of a cryptographic proof system. We present SnarkUnsat, a SNARK for UNSAT, and its zero-knowledge counterpart, zk-SnarkUnsat. Our constraint system efficiently checks solver-produced witnesses by eliminating two major sources of overhead in prior approaches: padding every clause to the maximum clause width and materializing intermediate inference steps in the witness. As a result, the execution trace scales with the number of literal occurrences in the witness, rather than its padded and unfolded representation. To handle large witnesses within bounded memory, we partition the execution trace into shards, each provable within a configurable memory budget. The resulting shard certificates can either be recursively aggregated into a single succinct argument or verified directly by a Lean-implemented verifier with end-to-end machine-checked soundness, from parsing the formula to establishing UNSAT. On the SAT Competition 2025 benchmarks, SnarkUnsat and recursively aggregated zk-SnarkUnsat each certify all 148 solver-produced witnesses, whereas prior work certifies only 19.
+
+```bibtex
+@misc{karthikeyan2026snarkunsat,
+  title = {{SNARKUNSAT: Verifiable UNSAT at Scale}},
+  author = {Ashwin Karthikeyan and Kuldeep S. Meel and Anwar Hithnawi},
+  eprint = {2612.29563},
+  archivePrefix = {arXiv},
+  year = {2026},
+  url = {https://arxiv.org/abs/2612.29563}
+}
+```
+
 ## Scaling Zero Knowledge UNSAT Verification via Normalized Chaining
 
 URL: https://pps-lab.com/publications/scaling-zkunsat/

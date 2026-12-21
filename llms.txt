@@ -51,6 +51,7 @@ Website: https://pps-lab.com/. The full text of this site is at https://pps-lab.
 
 ## Publications
 
+- [SNARKUNSAT: Verifiable UNSAT at Scale](https://pps-lab.com/publications/snarkunsat/): Ashwin Karthikeyan, Kuldeep S. Meel, Anwar Hithnawi. Preprint, arXiv:2612.29563, 2026. Paper: https://arxiv.org/abs/2612.29563. Code: https://github.com/pps-lab/snarkunsat.
 - [Scaling Zero Knowledge UNSAT Verification via Normalized Chaining](https://pps-lab.com/publications/scaling-zkunsat/): Ashwin Karthikeyan, Ethan Kharitonov, Kuldeep S. Meel, Anwar Hithnawi. Conference on Logic for Programming, Artificial Intelligence, and Reasoning (LPAR 2026), 2026. Paper: https://arxiv.org/abs/2609.19353. Code: https://github.com/meelgroup/chain-normalize.git.
 - [Atlas: Efficient Verifiable Semantic Search](https://pps-lab.com/publications/atlas/): Nikolay Avramov, Hidde Lycklama, Alexander Viand, Anwar Hithnawi. Preprint, arXiv:2609.11841, 2026. Paper: https://arxiv.org/abs/2609.11841.
 - [Towards Practical Zero-Knowledge Proof for PSPACE](https://pps-lab.com/publications/zkpspace/): Ashwin Karthikeyan, Hengyu Liu, Kuldeep S. Meel, Ning Luo. IEEE Security and Privacy (Oakland) 2026, 2026. Paper: https://arxiv.org/abs/2511.15071. Code: https://github.com/PP-FM/zkqbf-suite.
