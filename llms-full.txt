@@ -625,6 +625,26 @@ Abstract: Semantic search is a core primitive of modern applications, powering r
 }
 ```
 
+## Enhancing Privacy, Neglecting Harms: An Analysis of Real-World Digital Privacy Incidents
+
+URL: https://pps-lab.com/publications/privacyharms/
+Authors: Shannon Veitch, C. Shem, Lena Csomor, Oleksandr Dudiy, Naone Kim, Khoi Le, Lina Saha, Alexander Viand, Anwar Hithnawi, Bailey Kacsmar
+Venue: Preprint, arXiv:2609.07217 (2026)
+Paper: https://arxiv.org/abs/2609.07217
+
+Abstract: Privacy-enhancing technologies (PETs) have emerged as a technical means for providing individuals with greater control over their information. Yet despite the growing deployment of PETs, people continue to experience privacy harms. In this work, we revisit our understanding of privacy incidents and the realities of those experiencing privacy harms, to assess whether the goals and abilities of PETs are misaligned with the harms people face. For our study, we collect news articles that correspond to a sample of 257 real-world privacy incidents. We employ content analysis over the articles to develop a new information flow model that encompasses the complexity of data flows and their relation to resulting harms. We demonstrate that our model captures both established and novel aspects of privacy incidents and their mitigations. In particular, it captures why consent is often insufficient to prevent privacy violations, how harms emerge from complex interactions among multiple entities and actions, and reveals a flaw in our understanding of PETs: a focus on enabling functionalities still permits the harms inherent in those functionalities. Moreover, we find that the entities best positioned to implement harm-preventing measures for the incidents in our sample are the least incentivized to do so. Overall, our model and analysis identify limitations of privacy technology research for harm prevention and further identifies paths for transforming how we approach the advancement of these technologies.
+
+```bibtex
+@misc{veitch2026enhancing,
+  title = {{Enhancing Privacy, Neglecting Harms: An Analysis of Real-World Digital Privacy Incidents}},
+  author = {Shannon Veitch and C. Shem and Lena Csomor and Oleksandr Dudiy and Naone Kim and Khoi Le and Lina Saha and Alexander Viand and Anwar Hithnawi and Bailey Kacsmar},
+  eprint = {2609.07217},
+  archivePrefix = {arXiv},
+  year = {2026},
+  url = {https://arxiv.org/abs/2609.07217}
+}
+```
+
 ## Towards Practical Zero-Knowledge Proof for PSPACE
 
 URL: https://pps-lab.com/publications/zkpspace/
@@ -3858,6 +3878,87 @@ All the code from our arithmetization of FHEW and TFHE can be found here in our 
 
 # Teaching
 
+## CSC364: Foundations of Computer Security (Fall 2025)
+
+URL: https://pps-lab.com/teaching/comsec/2025/
+
+#### Overview
+This course is an introduction to computer security. It covers the principles and practice of designing secure systems, with topics including cryptography, operating system security, network security, and software security. Students will learn to build, reason about, and analyze secure systems, while also examining how real-world systems break in practice through vulnerabilities, exploits, and attacks. The course serves as an entry point for undergraduates and provides the foundation for advanced courses in applied cryptography, systems and network security, and machine learning security.
+
+#### Course Information
+
+- **Instructor**: Prof. [Anwar Hithnawi](https://pps-lab.com/people/anwarhithnawi/)
+- **TAs**: Ashwin Karthikeyan, Nikolay Avramov, Ziyang Jin, Sajad Maghrebi
+- **E-mail**: [csc364-2025-09@cs.toronto.edu](mailto:csc364-2025-09@cs.toronto.edu)
+- **Lectures:** Mondays, 9:00–11:00 AM · BA 1180
+- **Discussions & Tutorials:** Wednesdays, 10:00–11:00 AM · BA 1130
+- **TA Office Hours:** Wednesdays, 11:00 AM–12:00 PM · BA 5287
+
+#### Important Links
+- **Course Website**: *Schedule, syllabus, readings, and general course information*
+- **Quercus**: *[Official announcements, lecture slides, and course communication](https://q.utoronto.ca/courses/395829)*
+- **Piazza**: *[Public discussion, Q&A, team formation, and peer support](https://piazza.com/class/melw27ngnfi5kv/)*
+- **MarkUs**: *[Submission platform for projects and homework](https://markus.teach.cs.toronto.edu/markus/courses/95)*
+- **Anonymous Feedback**: [Submit here](https://forms.gle/ULNzQ41yP8LwJugf7)
+
+#### Course Evaluation
+- **Homeworks (10%)**
+- **Projects (20%)**
+- **Midterm Exam (30%)** - (October 22 at 10:00)
+- **Final Exam (40%)**   - (December 10 at 19:00)
+
+#### Textbooks  
+
+There is no single required textbook for this course. We will rely heavily on the [**Berkeley Introduction to Security Textbook**](https://textbook.cs161.org/).  
+For the cryptography portion of the course, we will use [**A Graduate Course in Applied Cryptography**](https://toc.cryptobook.us/). Exact sections and reading materials will be specified in the course schedule.  Optional readings are recommended for deeper understanding but will not be part of the exam.
+
+  
+
+#### Assignments  
+There will be four written homework assignments and two programming projects. Homework needs to be done individually. Both programming projects may be completed in pairs. Late submissions are subject to the following policy: students may request up to three days of extension without penalty; beyond this, a deduction of 20% will be applied for each additional day late.
+
+#### Schedule and Readings
+This schedule is tentative and subject to updates throughout the semester.
+
+## CSC364: Foundations of Computer Security (Fall 2026)
+
+URL: https://pps-lab.com/teaching/comsec/
+
+#### Overview
+This course is an introduction to computer security. It covers the principles and practice of designing secure systems, with topics including cryptography, operating system security, network security, and software security. Students will learn to build, reason about, and analyze secure systems, while also examining how real-world systems break in practice through vulnerabilities, exploits, and attacks. The course serves as an entry point for undergraduates and provides the foundation for advanced courses in applied cryptography, systems and network security, and machine learning security.
+#### Course Information
+This year the course is offered in two sections (same lectures and course material, shared assignments and exams).
+
+- **Instructors**: Prof. [Anwar Hithnawi](https://pps-lab.com/people/anwarhithnawi/) &middot; Prof. [Thomas Ristenpart](https://www.cs.toronto.edu/~ristenpart/) 
+- **TAs**: Ashwin Karthikeyan, Nikolay Avramov, Ziyang Jin, Victoria Cimpu, Eric Liu, Anthony DiMaggio
+- **E-mail**: [csc364-2026-09@cs.toronto.edu](mailto:csc364-2026-09@cs.toronto.edu)
+- **Lectures:**
+  - **LEC0101**: Mondays, 9:00&ndash;11:00 AM &middot; SS 1070
+  - **LEC0201**: Mondays, 11:00 AM&ndash;1:00 PM &middot; SS 2135
+- **Discussions & Tutorials:**
+  - **LEC0101**: Wednesdays, 10:00&ndash;11:00 AM &middot; KP 108
+  - **LEC0201**: Wednesdays, 11:00 AM&ndash;12:00 PM &middot; KP 108
+- **TA Office Hours:** Wednesdays, 1:00 PM&ndash;2:00 PM &middot; BA 2270
+#### Important Links
+- **Course Website**: *Schedule, syllabus, readings, and general course information*
+- **Quercus**: *[Official announcements, lecture slides, homework submission, and course communication](https://q.utoronto.ca/courses/442743)*
+- **Piazza**: *[Public discussion, Q&A, team formation, and peer support](https://piazza.com/class/msxr7gxy886ue)*
+- **MarkUs**: *[Submission platform for projects](https://markus.teach.cs.toronto.edu/markus/courses/173)*
+#### Course Evaluation
+- **Homeworks (10%)**
+- **Projects (20%)**
+- **Midterm Exam (30%)** - (October 21)
+- **Final Exam (40%)**   - (December 16 at 7:00 PM, Room WB 116)
+#### Textbooks  
+There is no single required textbook for this course. We will rely heavily on the [**Berkeley Introduction to Security Textbook**](https://textbook.cs161.org/).  
+For the cryptography portion of the course, we will use [**A Graduate Course in Applied Cryptography**](https://toc.cryptobook.us/). Exact sections and reading materials will be specified in the course schedule.  Optional readings are recommended for deeper understanding but will not be part of the exam.
+  
+#### Assignments  
+There will be four written homework assignments and two programming projects. Homework needs to be done individually. Both programming projects may be completed in pairs. Late submissions are subject to the following policy: students may request up to three days of extension without penalty; beyond this, a deduction of 20% will be applied for each additional day late.
+
+#### Schedule and Readings
+This schedule is tentative and subject to updates throughout the semester.
+
 ## CSC2231HS: Privacy-Enhancing Technologies (Winter 2025)
 
 URL: https://pps-lab.com/teaching/pets/2025/
@@ -4036,87 +4137,6 @@ Large-language model-based tools (e.g., ChatGPT) can be very helpful, and you ar
 
 #### Schedule and Readings
 The schedule may be adjusted as the semester progresses; any changes will be announced in class and on Quercus. If you have questions, please contact the instructor. Check this [**link**](https://docs.google.com/spreadsheets/d/17rPuyfp9uMVIqcnYq2pNiSg11HSoCkk0qpcaG7N5An4/edit?gid=0#gid=0) to find out when you're presenting.
-
-## CSC364: Foundations of Computer Security (Fall 2025)
-
-URL: https://pps-lab.com/teaching/comsec/2025/
-
-#### Overview
-This course is an introduction to computer security. It covers the principles and practice of designing secure systems, with topics including cryptography, operating system security, network security, and software security. Students will learn to build, reason about, and analyze secure systems, while also examining how real-world systems break in practice through vulnerabilities, exploits, and attacks. The course serves as an entry point for undergraduates and provides the foundation for advanced courses in applied cryptography, systems and network security, and machine learning security.
-
-#### Course Information
-
-- **Instructor**: Prof. [Anwar Hithnawi](https://pps-lab.com/people/anwarhithnawi/)
-- **TAs**: Ashwin Karthikeyan, Nikolay Avramov, Ziyang Jin, Sajad Maghrebi
-- **E-mail**: [csc364-2025-09@cs.toronto.edu](mailto:csc364-2025-09@cs.toronto.edu)
-- **Lectures:** Mondays, 9:00–11:00 AM · BA 1180
-- **Discussions & Tutorials:** Wednesdays, 10:00–11:00 AM · BA 1130
-- **TA Office Hours:** Wednesdays, 11:00 AM–12:00 PM · BA 5287
-
-#### Important Links
-- **Course Website**: *Schedule, syllabus, readings, and general course information*
-- **Quercus**: *[Official announcements, lecture slides, and course communication](https://q.utoronto.ca/courses/395829)*
-- **Piazza**: *[Public discussion, Q&A, team formation, and peer support](https://piazza.com/class/melw27ngnfi5kv/)*
-- **MarkUs**: *[Submission platform for projects and homework](https://markus.teach.cs.toronto.edu/markus/courses/95)*
-- **Anonymous Feedback**: [Submit here](https://forms.gle/ULNzQ41yP8LwJugf7)
-
-#### Course Evaluation
-- **Homeworks (10%)**
-- **Projects (20%)**
-- **Midterm Exam (30%)** - (October 22 at 10:00)
-- **Final Exam (40%)**   - (December 10 at 19:00)
-
-#### Textbooks  
-
-There is no single required textbook for this course. We will rely heavily on the [**Berkeley Introduction to Security Textbook**](https://textbook.cs161.org/).  
-For the cryptography portion of the course, we will use [**A Graduate Course in Applied Cryptography**](https://toc.cryptobook.us/). Exact sections and reading materials will be specified in the course schedule.  Optional readings are recommended for deeper understanding but will not be part of the exam.
-
-  
-
-#### Assignments  
-There will be four written homework assignments and two programming projects. Homework needs to be done individually. Both programming projects may be completed in pairs. Late submissions are subject to the following policy: students may request up to three days of extension without penalty; beyond this, a deduction of 20% will be applied for each additional day late.
-
-#### Schedule and Readings
-This schedule is tentative and subject to updates throughout the semester.
-
-## CSC364: Foundations of Computer Security (Fall 2026)
-
-URL: https://pps-lab.com/teaching/comsec/
-
-#### Overview
-This course is an introduction to computer security. It covers the principles and practice of designing secure systems, with topics including cryptography, operating system security, network security, and software security. Students will learn to build, reason about, and analyze secure systems, while also examining how real-world systems break in practice through vulnerabilities, exploits, and attacks. The course serves as an entry point for undergraduates and provides the foundation for advanced courses in applied cryptography, systems and network security, and machine learning security.
-#### Course Information
-This year the course is offered in two sections (same lectures and course material, shared assignments and exams).
-
-- **Instructors**: Prof. [Anwar Hithnawi](https://pps-lab.com/people/anwarhithnawi/) &middot; Prof. [Thomas Ristenpart](https://www.cs.toronto.edu/~ristenpart/) 
-- **TAs**: Ashwin Karthikeyan, Nikolay Avramov, Ziyang Jin, Victoria Cimpu, Eric Liu, Anthony DiMaggio
-- **E-mail**: [csc364-2026-09@cs.toronto.edu](mailto:csc364-2026-09@cs.toronto.edu)
-- **Lectures:**
-  - **LEC0101**: Mondays, 9:00&ndash;11:00 AM &middot; SS 1070
-  - **LEC0201**: Mondays, 11:00 AM&ndash;1:00 PM &middot; SS 2135
-- **Discussions & Tutorials:**
-  - **LEC0101**: Wednesdays, 10:00&ndash;11:00 AM &middot; KP 108
-  - **LEC0201**: Wednesdays, 11:00 AM&ndash;12:00 PM &middot; KP 108
-- **TA Office Hours:** Wednesdays, 1:00 PM&ndash;2:00 PM &middot; BA 2270
-#### Important Links
-- **Course Website**: *Schedule, syllabus, readings, and general course information*
-- **Quercus**: *[Official announcements, lecture slides, homework submission, and course communication](https://q.utoronto.ca/courses/442743)*
-- **Piazza**: *[Public discussion, Q&A, team formation, and peer support](https://piazza.com/class/msxr7gxy886ue)*
-- **MarkUs**: *[Submission platform for projects](https://markus.teach.cs.toronto.edu/markus/courses/173)*
-#### Course Evaluation
-- **Homeworks (10%)**
-- **Projects (20%)**
-- **Midterm Exam (30%)** - (October 21)
-- **Final Exam (40%)**   - (December 16 at 7:00 PM, Room WB 116)
-#### Textbooks  
-There is no single required textbook for this course. We will rely heavily on the [**Berkeley Introduction to Security Textbook**](https://textbook.cs161.org/).  
-For the cryptography portion of the course, we will use [**A Graduate Course in Applied Cryptography**](https://toc.cryptobook.us/). Exact sections and reading materials will be specified in the course schedule.  Optional readings are recommended for deeper understanding but will not be part of the exam.
-  
-#### Assignments  
-There will be four written homework assignments and two programming projects. Homework needs to be done individually. Both programming projects may be completed in pairs. Late submissions are subject to the following policy: students may request up to three days of extension without penalty; beyond this, a deduction of 20% will be applied for each additional day late.
-
-#### Schedule and Readings
-This schedule is tentative and subject to updates throughout the semester.
 
 
 # News

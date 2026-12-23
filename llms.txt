@@ -54,6 +54,7 @@ Website: https://pps-lab.com/. The full text of this site is at https://pps-lab.
 - [SNARKUNSAT: Verifiable UNSAT at Scale](https://pps-lab.com/publications/snarkunsat/): Ashwin Karthikeyan, Kuldeep S. Meel, Anwar Hithnawi. Preprint, arXiv:2612.29563, 2026. Paper: https://arxiv.org/abs/2612.29563. Code: https://github.com/pps-lab/snarkunsat.
 - [Scaling Zero Knowledge UNSAT Verification via Normalized Chaining](https://pps-lab.com/publications/scaling-zkunsat/): Ashwin Karthikeyan, Ethan Kharitonov, Kuldeep S. Meel, Anwar Hithnawi. Conference on Logic for Programming, Artificial Intelligence, and Reasoning (LPAR 2026), 2026. Paper: https://arxiv.org/abs/2609.19353. Code: https://github.com/meelgroup/chain-normalize.git.
 - [Atlas: Efficient Verifiable Semantic Search](https://pps-lab.com/publications/atlas/): Nikolay Avramov, Hidde Lycklama, Alexander Viand, Anwar Hithnawi. Preprint, arXiv:2609.11841, 2026. Paper: https://arxiv.org/abs/2609.11841.
+- [Enhancing Privacy, Neglecting Harms: An Analysis of Real-World Digital Privacy Incidents](https://pps-lab.com/publications/privacyharms/): Shannon Veitch, C. Shem, Lena Csomor, Oleksandr Dudiy, Naone Kim, Khoi Le, Lina Saha, Alexander Viand, Anwar Hithnawi, Bailey Kacsmar. Preprint, arXiv:2609.07217, 2026. Paper: https://arxiv.org/abs/2609.07217.
 - [Towards Practical Zero-Knowledge Proof for PSPACE](https://pps-lab.com/publications/zkpspace/): Ashwin Karthikeyan, Hengyu Liu, Kuldeep S. Meel, Ning Luo. IEEE Security and Privacy (Oakland) 2026, 2026. Paper: https://arxiv.org/abs/2511.15071. Code: https://github.com/PP-FM/zkqbf-suite.
 - [HEIR: A Universal Compiler for Homomorphic Encryption](https://pps-lab.com/publications/alex_specific/heir/): Asra Ali, Jaeho Choi, Bryant Gipson, Shruthi Gorantala, Jeremy Kun, Wouter Legiest, Lawrence Lim, Alexander Viand, Meron Zerihun Demissie, Hongren Zheng. Preprint, arXiv:2508.11095, 2025. Paper: https://arxiv.org/abs/2508.11095. Code: https://github.com/google/heir.
 - [DPolicy: Managing Privacy Risks Across Multiple Releases with Differential Privacy](https://pps-lab.com/publications/dpolicy/): Nicolas Küchler, Alexander Viand, Hidde Lycklama, Anwar Hithnawi. IEEE Security and Privacy (Oakland) 2025, 2025. Paper: https://arxiv.org/abs/2505.06747. Code: https://github.com/pps-lab/dpolicy. Slides: https://pps-lab.com/files/DPolicy_SP25_presentation.pdf.
@@ -84,11 +85,11 @@ Website: https://pps-lab.com/. The full text of this site is at https://pps-lab.
 
 ## Teaching
 
+- [CSC364: Foundations of Computer Security](https://pps-lab.com/teaching/comsec/2025/): Fall 2025
+- [CSC364: Foundations of Computer Security](https://pps-lab.com/teaching/comsec/): Fall 2026
 - [CSC2231HS: Privacy-Enhancing Technologies](https://pps-lab.com/teaching/pets/2025/): Winter 2025
 - [CSC2231HS: Privacy-Enhancing Technologies](https://pps-lab.com/teaching/pets/): Fall 2026
 - [CSC2231HS: Privacy-Enhancing Technologies](https://pps-lab.com/teaching/pets/2026w/): Winter 2026
-- [CSC364: Foundations of Computer Security](https://pps-lab.com/teaching/comsec/2025/): Fall 2025
-- [CSC364: Foundations of Computer Security](https://pps-lab.com/teaching/comsec/): Fall 2026
 
 ## News
 

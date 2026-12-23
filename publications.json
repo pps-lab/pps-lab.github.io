@@ -77,6 +77,37 @@
       "bibtex": "@misc{avramov2026atlas,\n  title = {{Atlas: Efficient Verifiable Semantic Search}},\n  author = {Nikolay Avramov and Hidde Lycklama and Alexander Viand and Anwar Hithnawi},\n  eprint = {2609.11841},\n  archivePrefix = {arXiv},\n  year = {2026},\n  url = {https://arxiv.org/abs/2609.11841}\n}"
     },
     {
+      "title": "Enhancing Privacy, Neglecting Harms: An Analysis of Real-World Digital Privacy Incidents",
+      "url": "https://pps-lab.com/publications/privacyharms/",
+      "year": 2026,
+      "date": "2026-09-07",
+      "venue": "Preprint, arXiv:2609.07217",
+      "preprint": true,
+      "arxiv": "2609.07217",
+      "authors": [
+        "Shannon Veitch",
+        "C. Shem",
+        "Lena Csomor",
+        "Oleksandr Dudiy",
+        "Naone Kim",
+        "Khoi Le",
+        "Lina Saha",
+        "Alexander Viand",
+        "Anwar Hithnawi",
+        "Bailey Kacsmar"
+      ],
+      "abstract": "Privacy-enhancing technologies (PETs) have emerged as a technical means for providing individuals with greater control over their information. Yet despite the growing deployment of PETs, people continue to experience privacy harms. In this work, we revisit our understanding of privacy incidents and the realities of those experiencing privacy harms, to assess whether the goals and abilities of PETs are misaligned with the harms people face. For our study, we collect news articles that correspond to a sample of 257 real-world privacy incidents. We employ content analysis over the articles to develop a new information flow model that encompasses the complexity of data flows and their relation to resulting harms. We demonstrate that our model captures both established and novel aspects of privacy incidents and their mitigations. In particular, it captures why consent is often insufficient to prevent privacy violations, how harms emerge from complex interactions among multiple entities and actions, and reveals a flaw in our understanding of PETs: a focus on enabling functionalities still permits the harms inherent in those functionalities. Moreover, we find that the entities best positioned to implement harm-preventing measures for the incidents in our sample are the least incentivized to do so. Overall, our model and analysis identify limitations of privacy technology research for harm prevention and further identifies paths for transforming how we approach the advancement of these technologies.",
+      "paper": "https://arxiv.org/abs/2609.07217",
+      "github": null,
+      "slides": null,
+      "poster": null,
+      "website": null,
+      "video": null,
+      "award": null,
+      "project": null,
+      "bibtex": "@misc{veitch2026enhancing,\n  title = {{Enhancing Privacy, Neglecting Harms: An Analysis of Real-World Digital Privacy Incidents}},\n  author = {Shannon Veitch and C. Shem and Lena Csomor and Oleksandr Dudiy and Naone Kim and Khoi Le and Lina Saha and Alexander Viand and Anwar Hithnawi and Bailey Kacsmar},\n  eprint = {2609.07217},\n  archivePrefix = {arXiv},\n  year = {2026},\n  url = {https://arxiv.org/abs/2609.07217}\n}"
+    },
+    {
       "title": "Towards Practical Zero-Knowledge Proof for PSPACE",
       "url": "https://pps-lab.com/publications/zkpspace/",
       "year": 2026,
